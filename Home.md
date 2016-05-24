@@ -1,5 +1,6 @@
+
 # COGS 121 - Makeup Assignment
-*Due: Tuesday 5/30, 12:00pm* 
+*Due: Tuesday 5/30, 12:00pm*
 
 The purpose of this assignment is to formalize the understanding of environment setup, OAuth 2.0, and data visualization. The assignment aims to integrate these concepts to design principles in application level.
 
@@ -12,6 +13,7 @@ The purpose of this assignment is to formalize the understanding of environment 
 ## Notes
 * This assignment is intended to be done individually.
 * This assignment may feel overwhelming, so **please start early**
+* The given boilerplate is broken (intentionally). It is your responsibility to fix it.
 * DO NOT PUSH OR SEND PULL REQUEST TO BOILERPLATE REPOSITORY
 * DO NOT PUSH ``.env`` OR ANY OTHER SENSITIVE INFORMATION TO REPOSITORY.
 
@@ -69,18 +71,24 @@ Make sure that following are functional:
     ```
     * If you used ``.env`` to keep DELPHI database connection URL, you may need following command:
     ```
-    heroku config:set DATABASE_CONNECTION_URL="postgres://cogs121_16_user:Delph!4COGS121@delphidata.ucsd.edu/delphibetadb"
+    heroku config:set DATABASE_CONNECTION_URL=<delphi url>
     ```
+
 ## Rubric
-TBA
+This assignment is out of 20 points. It will be graded heavily on how well you applied and executed the design skills you have been taught.
+
+For usability heuristics criteria, following the heuristics is worth 1 point each per heuristic. To receive the full point for a heuristic, you must apply that heuristic somewhere in your application. No use of a heuristic results in 0 points for that heuristic. If you apply a heuristic somewhere in your application, but violate that same heuristic somewhere else in your application, you will only receive 0.5 points for that heuristic. (Note: for some of the heuristics like recognition over recall, applying is the same as not violating, so just worry about not violating that heuristic). **For each heuristic, include a one sentence description in the README of how your application addresses that heuristic**.
+
+The choice of tools and design decisions must be documented in README. That is, if you choose to use jQuery over Angular.js (as an example), you must list pros and cons for each of these tools and how your choice impact the design of your application.
+
 | Criteria                                                                                       | Points |
 |------------------------------------------------------------------------------------------------|--------|
 | The application utilizes Postgres to extract data from the DELPHI database                     | 1      |
-| The application utilizes D3 to visualize data from the dataset                                 | 1      | 
-| The application utilizes Passport to authenticate user(s)                                      | 1      | 
+| The application utilizes D3 to visualize data from the dataset                                 | 1      |
+| The application utilizes Passport to authenticate user(s)                                      | 1      |
 | The application utilizes MongoDB to store user accounts                                        | 1      |
-| The application successfully addresses a specific problem in the scenario                      | 1      |
+| The application successfully addresses and attempts to solve relevant problems                 | 1      |
 | The application properly incorporates all 10 usability heuristics                              | 10     |
-| Design decisions are properly justified                                                        | 1      |
+| Design decisions are properly justified (README)                                               | 1      |
 | The application is creative/intuitive                                                          | 2      |
 | **INDIVIDUAL**: Peer review completed (CATME)                                                  | 2      |
