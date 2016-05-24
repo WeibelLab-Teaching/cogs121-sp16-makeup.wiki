@@ -50,16 +50,17 @@ Make sure that following are functional:
 ## The Assignment
 1. Fork and Clone: https://github.com/WeibelLab-Teaching/cogs121-sp16-makeup
 2. Use ``npm`` to create package.json and install following ``node_modules``: express (4.13.4), express-handlebars (3.0.0), body-parser (1.15.0), mongodb (1.4.30), mongoose (3.8.23), connect-mongo (1.1.0), cookie-parser (1.4.1), dotenv (2.0.0), express-session (1.13.0), method-override (2.3.5), passport (0.3.2), pg (4.5.3)
-3. Choose one scenario for your application
+3. Make sure you have a SESSION_SECRET set as ``160cb2e6193ecef5082a4dd4c94254ca009ccfc2c2a28b959752b70025124b98``. It is highly recommended that you use ``.env`` as you may look at other COGS 121 assignments that utilizes ``.env``.
+4. Choose one scenario for your application
     * **Uber/Lyft Drivers** Help Uber/Lyft drivers around San Diego get the most profit by helping them position themselves closer to high demand areas. Alternatively, help Uber/Lyft drivers be in better positions to help people that are under the influence get home safely.
     * **Patrolling San Diego** Design a tool to help law enforcement officers efficiently patrol areas that unsafe (ie. have high crime rates).
     * **AirBnB Rentals** Design a tool to help AirBnB customers find the best renting deals around San Diego.
     * **Housing Deals** Help real estate agents analyze housing rates and get the most profit through selling housing property around San Diego.
-4. Once you chose a scenario, create a web application for that scenario in which:
+5. Once you chose a scenario, create a web application for that scenario in which:
     * a user can login with their social media account (e.g. Twitter, Facebook, etc.), and
     * visualize a DELPHI dataset of your choice using D3
-5. Your application should be intuitive and has applied [10 usability heuristics] (https://www.nngroup.com/articles/ten-usability-heuristics/)
-6. When your application is finished, push to GitHub and Deploy to Heroku
+6. Your application should be intuitive and has applied [10 usability heuristics] (https://www.nngroup.com/articles/ten-usability-heuristics/)
+7. When your application is finished, push to GitHub and Deploy to Heroku
     * Create your own GitHub repository and Heroku application
     * To allow MongoDB to work in Heroku, you may need following command:
     ```heroku addons:add mongolab```
@@ -67,7 +68,7 @@ Make sure that following are functional:
     ```
     heroku config:set TWITTER_CONSUMER_KEY=<your consumer key without quotes>
     heroku config:set TWITTER_CONSUMER_SECRET=<your consumer secret without quotes>
-    heroku config:set SESSION_SECRET=4fa238c5d0d632881b6786f3b2d944950169948f
+    heroku config:set SESSION_SECRET=160cb2e6193ecef5082a4dd4c94254ca009ccfc2c2a28b959752b70025124b98
     ```
     * If you used ``.env`` to keep DELPHI database connection URL, you may need following command:
     ```
