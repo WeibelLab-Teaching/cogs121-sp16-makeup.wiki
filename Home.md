@@ -1,6 +1,6 @@
 
 # COGS 121 - Makeup Assignment
-*Due: Tuesday 5/30, 12:00pm*
+*Due: Sunday 06/05, 12:00pm*
 
 The purpose of this assignment is to formalize the understanding of environment setup, OAuth 2.0, and data visualization. The assignment aims to integrate these concepts to design principles in application level.
 
